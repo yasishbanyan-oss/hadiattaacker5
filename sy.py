@@ -19,8 +19,8 @@ from aiogram.enums import ButtonStyle
 logging.basicConfig(format='%(asctime)s - %(name)s - %(levelname)s - %(message)s', level=logging.INFO)
 
 # --- تنظیمات اولیه ---
-BOT_TOKEN = "8791724770:AAFVk9FHklBaZ7o5pOE1-2LWNJKx7k68yQE"
-OWNER_ID = 6749949992
+BOT_TOKEN = "8335967580:AAHTLfpMZv16or9a5ZKjN4uuwk2T-fVi5Nc"
+OWNER_ID = 7531540968
 DB_FILE = "database.json"
 
 DEFAULT_BOT_DATA = {
